@@ -1,0 +1,33 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+@keyframes move {
+    0% {
+        background-color: red;
+        transform: translate(0, 0);
+    }
+    25% {
+        background-color: blue;
+        transform: translate(0, 200px);
+    }
+    50% {
+        background-color: green;
+        transform: translate(200px, 200px);
+    }
+    75% {
+        background-color: yellow;
+        transform: translate(200px, 0);
+    }
+}
+.box {
+    --wh: 100px;
+
+    width: var(--wh);
+    height: var(--wh);
+    background-color: red;
+
+    animation: move 2s infinite;
+}
